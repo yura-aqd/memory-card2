@@ -7,7 +7,7 @@ QPushButton, QLabel, QButtonGroup)                       # Кнопка, тек�
 from random import shuffle                               # Для перемішування варіантів відповідей
 
 
-
+    #wdsawdsawdsawdwsawds
 
 # === Клас для зберігання одного питання ===
 class Question():
@@ -282,4 +282,5 @@ window.show()
 
 
 # Запускаємо основний цикл програми
+
 app.exec()
